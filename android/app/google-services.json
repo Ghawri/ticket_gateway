@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "1091160776392",
+    "project_id": "ticket-gateway-6a038",
+    "storage_bucket": "ticket-gateway-6a038.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1091160776392:android:c7ed92446c52f8755b0ffd",
+        "android_client_info": {
+          "package_name": "com.example.ticket_gateway"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1091160776392-425b9i60pgn87ee5s8mq9g1vh6e4pcfs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjZj_gH970OzBlEcYpsZyg5HxTG8bwYQs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1091160776392-425b9i60pgn87ee5s8mq9g1vh6e4pcfs.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1091160776392-oq1gd90k5l62t21sg78t0kro5v5h1qh7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ticketGateway"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,13 @@
+import 'package:flutter/material.dart';
+import 'package:ticket_gateway/utils/constants/sizes.dart';
+
+class TSpacingStyle{
+  static const EdgeInsetsGeometry paddingWithAppBarHeight = EdgeInsets.only(
+     top: TSize.appBarHeight,
+        left: TSize.defaultSpace,
+        bottom: TSize.defaultSpace,
+        right: TSize.defaultSpace,
+  );
+
+
+}
